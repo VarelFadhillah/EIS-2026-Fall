@@ -54,6 +54,11 @@ students:
     github: AN-NISA-ASSYFA
     photo: AN-NISA-ASSYFA.png
     nim: "12550321696"
+    
+  - name: Tya Hasva
+    github: TyaHasva
+    photo: tyahasva.png
+    nim: "12550324947"
 
   - name: Naurah Zahwa Istiqoomah
     github: NaurahZahwaIstiqoomah
@@ -71,6 +76,25 @@ students:
     nim: "12550312366"
 
  - name: Varel Fadhillah
-    github: VarelFadhillah
-    photo: VarelFadhillah.png
+    github: varelfadhillah
+    photo: varelfadhillah.png
     nim: "12550312713"
+  - name: Bagus Ahlik
+    github: bagusahlik
+    photo: bagusahlik.png
+    nim: "12550312347"
+
+  - name: Jack Axel Alana Dolok Saribu
+    github: jackaxelalanadoloksaribu
+    photo: jackaxelalanadoloksaribu.png
+    nim: "12550312352"
+
+  - name: Adwa Rafhi Zikri
+    github: adwarafhizikri2312
+    photo: adwarafhizikri2312.png
+    nim: "12550312510"
+
+  - name: Awwal Rahmadillah Putra
+    github: awwalrahmadillahputra
+    photo: awwalrahmadillahputra.png
+    nim: "12550314970"
