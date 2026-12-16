@@ -55,15 +55,15 @@ students:
     photo: AN-NISA-ASSYFA.png
     nim: "12550321696"
 
+     - name: Amelya Putri
+    github: 12550322544-stack
+    photo: 12550322544-stack.png
+    nim: "12550322544"
+
   - name: Naurah Zahwa Istiqoomah
     github: NaurahZahwaIstiqoomah
     photo: NaurahZahwaIstiqoomah.png
     nim: "12550323032"
-
-  - name: Amelya Putri
-    github: 12550322544-stack
-    photo: 12550322544-stack.png
-    nim: "12550322544"
     
   - name: Iqbal Nofaldy Yusuf
     github: IqbalNofaldyYusuf
@@ -74,3 +74,8 @@ students:
     github: awwalrahmadillahputra
     photo: awwalrahmadillahputra.png
     nim: "12550314970"
+    
+  - name: Varel Fadhillah
+    github: VarelFadhillah
+    photo: VarelFadhilla.png
+    nim: "12550312713"
