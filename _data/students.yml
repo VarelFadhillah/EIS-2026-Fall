@@ -54,6 +54,11 @@ students:
     github: AN-NISA-ASSYFA
     photo: AN-NISA-ASSYFA.png
     nim: "12550321696"
+    
+  - name: Tya Hasva
+    github: TyaHasva
+    photo: tyahasva.png
+    nim: "12550324947"
 
      - name: Amelya Putri
     github: 12550322544-stack
@@ -79,3 +84,12 @@ students:
     github: VarelFadhillah
     photo: VarelFadhilla.png
     nim: "12550312713"
+  - name: Bagus Ahlik
+    github: bagusahlik
+    photo: bagusahlik.png
+    nim: "12550312347"
+
+  - name: Jack Axel Alana Dolok Saribu
+    github: jackaxelalanadoloksaribu
+    photo: jackaxelalanadoloksaribu.png
+    nim: "12550312352"
